@@ -2,6 +2,12 @@
 
 Paket latihan esai untuk mahasiswa Akuntansi Universitas Terbuka, disusun berdasarkan materi inisiasi, tugas tutorial, dan cakupan publik BMP EACC4206.
 
+## Buka versi web
+
+**[Buka Ruang Latihan di browser](https://amiroh157.github.io/simulasi-uas-lab-perpajakan-eacc4206/)**
+
+Gratis, tanpa login, dengan kunci jawaban buka-tutup dan tombol cetak/simpan PDF.
+
 **Bukan naskah resmi UT, bocoran, atau jaminan soal yang akan keluar.** Format empat soal dengan bobot masing-masing 25 mengikuti kebutuhan latihan, bukan format UAS resmi yang telah terverifikasi.
 
 ## Isi
