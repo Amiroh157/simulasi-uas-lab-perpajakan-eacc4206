@@ -64,6 +64,8 @@ Urutan tersebut didasarkan pada kompleksitas latihan, bukan probabilitas statist
 
 ## Rujukan publik
 
+Materi kilat tambahan memakai konteks contoh 2025 dan asumsi eksplisit, bukan klaim aturan seluruh tahun atau cakupan lengkap BMP. Penjelasan PPnBM merujuk prinsip dalam naskah UU PPN setelah HPP, bukan tarif PPN lama pada artikel sejarah.
+
 - [Perpustakaan UT — EACC4206 Laboratorium Perpajakan](https://pustaka.ut.ac.id/lib/eacc4206-laboratorium-perpajakan/): Fauzan Misra, edisi 1, 2025; enam modul, dua SKS.
 - [UT — Tinjauan Mata Kuliah EACC4206](https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/EACC4206-TM.pdf): cakupan dan tujuan pembelajaran.
 - [DJP — Skema baru PPh 21 dan contoh TER untuk K/0](https://www.pajak.go.id/id/berita/pajak-jateng-ii-bahas-skema-baru-pemotongan-pph-pasal-21-ter-di-solopos).
@@ -72,5 +74,8 @@ Urutan tersebut didasarkan pada kompleksitas latihan, bukan probabilitas statist
 - [DJP — Ketentuan PMK 131 Tahun 2024](https://www.pajak.go.id/index.php/id/peraturan/perlakuan-pajak-pertambahan-nilai-atas-impor-barang-kena-pajak-penyerahan-barang-kena).
 - [JDIH Kemenkeu — PMK 15 Tahun 2025 tentang Pemeriksaan Pajak](https://jdih.kemenkeu.go.id/dok/pmk-15-tahun-2025).
 - [DJP — Teks ketentuan Pemeriksaan Pajak](https://pajak.go.id/id/peraturan/pemeriksaan-pajak).
+- [DJP — Buku Cermat Pemotongan PPh 21](https://www.pajak.go.id/sites/default/files/2024-01/Buku%20Cermat%20Pemotongan%20PPh%20Pasal%2021.pdf): pegawai tidak tetap, bukan pegawai, dan kategori pemotongan.
+- [DJP — PPh Pasal 4 ayat (2)](https://pajak.go.id/id/pph-pasal-4-ayat-2): objek dan tarif final umum; prosedur/setoran dalam halaman lama harus dibaca sesuai periode, bukan otomatis dipakai untuk 2025–2026.
+- [DJP — Naskah UU PPN dengan perubahan UU HPP](https://pajak.go.id/sites/default/files/2021-12/SDSN%20UU%20PPN%20Indo-%20dengan%20tanda%20perubahan_UU%20HPP.pdf): prinsip PPnBM satu kali, pengkreditan, dan fasilitas PPN.
 
 Dasar normatif untuk pendalaman meliputi UU PPh beserta perubahannya (khususnya Pasal 6, 9, 17, 22–25 dan 31E), UU PPN beserta perubahannya, UU KUP beserta perubahannya, PP 58/2023, PMK 168/2023, PMK 141/2015 untuk jumlah bruto jasa terkait, UU 1/2022 dan Perda terkait untuk pajak daerah, UU 10/2020 untuk bea meterai, serta PMK 118/2024 dan PMK 15/2025 untuk administrasi sengketa dan pemeriksaan. Daftar ini adalah rujukan pendalaman, bukan klaim bahwa seluruh teks peraturan telah diperiksa pasal demi pasal.

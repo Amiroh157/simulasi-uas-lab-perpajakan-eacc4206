@@ -7,7 +7,7 @@ layout: null
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#154e43">
-  <meta name="description" content="Latihan mandiri UAS Laboratorium Perpajakan EACC4206: 4 soal esai, kunci jawaban buka-tutup, dan rubrik penilaian. Gratis, tanpa login.">
+  <meta name="description" content="Belajar kilat UAS Laboratorium Perpajakan EACC4206: jalur 30, 60, 120 menit, ringkasan materi, contoh, latihan pendek, dan 4 soal esai. Gratis, tanpa login.">
   <title>Ruang Latihan — Laboratorium Perpajakan EACC4206</title>
   <style>
     :root { color-scheme: light; --ink: #183b34; --muted: #566b64; --green: #154e43; --paper: #f6f5ef; --line: #dce3da; }
@@ -70,11 +70,22 @@ layout: null
     details[open] > summary { border-bottom: 1px solid var(--line); background: #edf2e9; }
     .hint { color: var(--muted); font-size: 14px; }
     .notes { margin-bottom: 60px; }
+    .paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+    .path { padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: #fffefa; }
+    .path h3 { font: 500 30px/1.3 Georgia, serif; margin: 0 0 6px; }
+    .path p, .path ol { font-size: 14px; }
+    .path ol { padding-left: 20px; }
+    .path.featured { background: #eaf0e8; border-color: #a6b9a3; }
+    .topic-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+    .topic-links a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; text-decoration: none; background: #fffefa; }
+    .formula { background: #eaf0e8; }
+    details:target { border-color: #497e60; box-shadow: 0 0 0 2px #497e6020; }
+    #materi .content > details { background: #f1f4ec; margin-top: 20px; }
     footer { padding: 26px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
     footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     @media (max-width: 640px) {
       .wrap { width: calc(100% - 32px); }
-      .bar { min-height: 66px; gap: 8px; }
+      .bar { min-height: 66px; gap: 8px; flex-wrap: wrap; padding-block: 12px; }
       .brand { font-size: 14px; }
       .brand span { width: 25px; height: 25px; margin-right: 5px; }
       nav { gap: 12px; }
@@ -90,6 +101,9 @@ layout: null
       .content { padding: 6px 18px 22px; font-size: 15px; }
       summary { padding: 19px 18px; }
       .instructions { padding: 20px; }
+      .paths { grid-template-columns: 1fr; }
+      .path { padding: 20px; }
+      html { scroll-padding-top: 110px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     @media print {
@@ -107,18 +121,22 @@ layout: null
       tr { break-inside: avoid; }
       h2, h3, h4 { break-after: avoid; }
       .section-head { margin-top: 24px; }
+      .paths { display: block; }
+      .path { margin-bottom: 12px; }
+      .topic-links { display: none; }
     }
   </style>
 </head>
 <body>
-  <a class="skip" href="#soal">Langsung ke soal</a>
+  <a class="skip" href="#belajar">Langsung ke belajar kilat</a>
   <header>
     <div class="wrap bar">
       <a class="brand" href="#beranda"><span>LP</span> Ruang Latihan</a>
       <nav aria-label="Navigasi utama">
+        <a href="#belajar">Belajar kilat</a>
+        <a href="#materi">Materi</a>
         <a href="#soal">Soal</a>
         <a href="#pembahasan">Pembahasan</a>
-        <a href="#catatan">Catatan</a>
       </nav>
     </div>
   </header>
@@ -126,9 +144,10 @@ layout: null
     <section class="hero" aria-labelledby="judul">
       <div class="eyebrow">Akuntansi · EACC4206 · Latihan mandiri</div>
       <h1 id="judul">Pahami kasusnya.<br><em>Kuasai perpajakannya.</em></h1>
-      <p class="lead">Persiapan UAS Laboratorium Perpajakan melalui empat studi kasus, lengkap dengan pembahasan dan rubrik penilaian. Baca langsung, gratis, tanpa login.</p>
+      <p class="lead">Sibuk? Mulai dari ringkasan dan contoh yang penting. Pilih jalur 30, 60, atau 120 menit, lalu uji pemahamanmu dengan latihan. Gratis, tanpa login.</p>
       <div class="actions">
-        <a class="button" href="#soal">Mulai latihan <span aria-hidden="true">↗</span></a>
+        <a class="button" href="#belajar">Mulai belajar kilat <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="#soal">Langsung ke soal</a>
         <button class="button secondary" type="button" onclick="window.print()">Cetak / simpan PDF</button>
       </div>
       <div class="stats" aria-label="Ringkasan latihan">
@@ -139,6 +158,77 @@ layout: null
       </div>
     </section>
     <aside class="notice"><strong>Simulasi, bukan soal resmi UT.</strong> Format, bobot, dan waktu adalah rancangan latihan, bukan ketentuan ujian yang telah dikonfirmasi. Gunakan tahun dan asumsi yang tercantum pada setiap kasus.</aside>
+    <section id="belajar" aria-labelledby="learn-title">
+      <div class="section-head"><h2 id="learn-title">Mulai dari waktu yang kamu punya.</h2><span>Tidak perlu membaca semua sekaligus.</span></div>
+      <p class="hint">Ini jalur hemat waktu berdasarkan kompleksitas materi, bukan prediksi soal yang pasti keluar. Waktu adalah perkiraan; kalau belum paham, perlambat. Bisa dicicil per 10–15 menit.</p>
+      <div class="paths">
+        <article class="path">
+          <h3>30 menit</h3><p><strong>Mode darurat · kenali alur utama.</strong></p>
+          <ol>
+            <li>3 menit: baca ringkasan rumus di bawah.</li>
+            <li>10 menit: <a href="#materi-1">rekonsiliasi fiskal</a> + pertanyaan pendeknya.</li>
+            <li>10 menit: <a href="#materi-2">PPN</a> + pertanyaan pendeknya.</li>
+            <li>7 menit: <a href="#materi-3">PPh 21</a>, fokus TER versus masa terakhir.</li>
+          </ol>
+          <p class="hint">Belum mencakup semua topik. Jika ada tambahan waktu, lanjut jalur 60 menit.</p>
+        </article>
+        <article class="path featured">
+          <h3>60 menit</h3><p><strong>Pilihan utama · tambah cakupan.</strong></p>
+          <ol>
+            <li>30 menit: selesaikan jalur darurat.</li>
+            <li>10 menit: <a href="#materi-4">PPh 22/23/26</a> dan <a href="#materi-5">kredit/angsuran</a>.</li>
+            <li>10 menit: <a href="#materi-6">PPh final</a>, <a href="#materi-7">PPnBM</a>, <a href="#materi-10">WPOP</a>.</li>
+            <li>10 menit: <a href="#materi-8">pajak daerah</a> dan <a href="#materi-9">pemeriksaan</a>.</li>
+          </ol>
+          <p class="hint">Jawab latihan pendek sebelum membuka jawabannya. Jangan hanya membaca.</p>
+        </article>
+        <article class="path">
+          <h3>120 menit</h3><p><strong>Mode lebih siap · praktik mandiri.</strong></p>
+          <ol>
+            <li>60 menit: selesaikan jalur satu jam.</li>
+            <li>20 menit: kerjakan <a href="#q-2">Soal 2</a> tanpa kunci.</li>
+            <li>15 menit: kerjakan <a href="#q-3">Soal 3</a>.</li>
+            <li>15 menit: pilih subsoal <a href="#q-1">Soal 1</a> dan <a href="#q-4">Soal 4</a>.</li>
+            <li>10 menit: cek pembahasan, ulangi langkah yang salah.</li>
+          </ol>
+          <p class="hint">Untuk simulasi empat soal lengkap, sediakan sesi terpisah sekitar 120 menit.</p>
+        </article>
+      </div>
+      <details class="formula" id="rumus">
+        <summary>Pegangan cepat — buka saat mengulang</summary>
+        <div class="content">
+          <ol>
+            <li><strong>Fiskal:</strong> laba komersial + koreksi positif − koreksi negatif − kompensasi rugi yang boleh → PKP.</li>
+            <li><strong>Pasal 31E:</strong> jika memenuhi syarat, bagian PKP fasilitas dikenai 11%, sisanya 22% pada contoh tarif umum badan.</li>
+            <li><strong>PPh 29:</strong> PPh terutang − kredit sah, termasuk setoran PPh 25.</li>
+            <li><strong>PPh 25 baru badan, kasus umum teratur:</strong> (PPh terutang − kredit 22/23/24) ÷ 12; bukan dikurangi angsuran 25 lama lagi.</li>
+            <li><strong>PPN:</strong> PK − PM dapat dikreditkan − kompensasi. Skema umum nonmewah contoh 2025: 12% × 11/12 × harga sebelum PPN.</li>
+            <li><strong>PPh 21:</strong> masa biasa bruto × TER; masa terakhir hitung pajak tahunan dengan Pasal 17, kurangi potongan sebelumnya.</li>
+            <li><strong>Impor:</strong> CIF + bea masuk + pungutan kepabeanan relevan → nilai impor → kalikan tarif PPh 22 yang tepat.</li>
+            <li><strong>PPh final:</strong> jangan dijadikan kredit pajak tahunan nonfinal. Sewa bangunan beda dengan sewa mesin.</li>
+            <li><strong>PPnBM:</strong> tambahan selain PPN; bukan PM yang boleh dikreditkan terhadap PPN.</li>
+            <li><strong>Sengketa:</strong> keberatan ke DJP; banding atas keputusan keberatan ke Pengadilan Pajak. Pisahkan cacat prosedur dari sengketa jumlah pajak.</li>
+          </ol>
+          <p><strong>Saat blank:</strong> tulis jenis pajak → dasar → rumus → angka → kesimpulan. Jangan mengarang nomor pasal.</p>
+        </div>
+      </details>
+    </section>
+    <section id="materi" aria-labelledby="material-title">
+      <div class="section-head"><h2 id="material-title">Materi inti, tanpa muter-muter.</h2><span>10 topik · contoh hitungan · latihan 30 detik</span></div>
+      <p class="hint">Contoh hitungan memakai konteks 2025 dan asumsi yang ditulis; pemeriksaan memakai konteks 2026. Ringkasan ini tidak menggantikan seluruh BMP. Buka topik yang sedang kamu pelajari.</p>
+      <div class="topic-links" aria-label="Pilih topik materi">
+        <a href="#materi-1">1. Fiskal</a><a href="#materi-2">2. PPN</a><a href="#materi-3">3. PPh 21</a><a href="#materi-4">4. PPh 22/23/26</a><a href="#materi-5">5. Kredit & angsuran</a><a href="#materi-6">6. PPh final</a><a href="#materi-7">7. PPnBM</a><a href="#materi-8">8. Pajak daerah</a><a href="#materi-9">9. Pemeriksaan</a><a href="#materi-10">10. WPOP & jawaban</a>
+      </div>
+      {% capture material %}{% include_relative MATERI-KILAT.md %}{% endcapture %}
+      {% assign material_parts = material | split: '## Materi ' %}
+      {% for part in material_parts offset:1 %}
+        {% assign heading = part | newline_to_br | split: '<br />' | first | strip %}
+        <details id="materi-{{ forloop.index }}">
+          <summary>{{ heading | escape }}</summary>
+          <div class="content">{{ part | remove_first: heading | markdownify }}</div>
+        </details>
+      {% endfor %}
+    </section>
     <section id="soal" aria-labelledby="soal-title">
       <div class="section-head"><h2 id="soal-title">01 / Lembar soal</h2><span>Kerjakan dahulu, buka pembahasan setelahnya.</span></div>
       <div class="instructions">
@@ -188,6 +278,18 @@ layout: null
   </main>
   <footer><div class="wrap"><span>Ruang Latihan / Laboratorium Perpajakan EACC4206</span><span>Belajar mandiri. Tidak berafiliasi resmi dengan UT.</span></div></footer>
   <script>
+    function openLinkedTopic() {
+      var target = document.getElementById(window.location.hash.slice(1));
+      if (target && target.tagName === 'DETAILS') target.open = true;
+    }
+    window.addEventListener('hashchange', openLinkedTopic);
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href^="#"]');
+      if (!link) return;
+      var target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target && target.tagName === 'DETAILS') target.open = true;
+    });
+    openLinkedTopic();
     document.querySelectorAll('.content table').forEach(function (table) {
       var wrapper = document.createElement('div');
       wrapper.className = 'table-scroll';
