@@ -64,6 +64,14 @@ Urutan tersebut didasarkan pada kompleksitas latihan, bukan probabilitas statist
 
 ## Rujukan publik
 
+### Pengembangan rangkuman interaktif
+
+Rangkuman enam modul dalam `MODUL.md` memadukan teks PPT inisiasi 1–8, tujuh PDF lokal (soal, jawaban, worksheet, dan formulir), DOCX jawaban sesi 2, serta nilai/formula workbook rekonsiliasi. Teks dalam gambar slide dan isian formulir yang tidak muncul dalam lapisan teks belum diverifikasi secara visual menyeluruh. Pemetaan slide/halaman dicantumkan pada setiap modul. Jawaban mahasiswa diperlakukan sebagai bahan pembanding, bukan sumber hukum atau kunci resmi.
+
+Katalog publik UT diperiksa kembali: Fauzan Misra, edisi 1, tahun 2025, enam modul, dua SKS. Pembaca fulltext masih menampilkan halaman login; isi lengkap BMP tidak digunakan sebagai sumber yang telah dibaca. Ringkasan, 24 kuis, 18 kartu, dan enam latihan hitungan merupakan materi latihan orisinal dengan konteks/asumsi eksplisit, bukan klaim cakupan seluruh kegiatan belajar BMP.
+
+Tidak ada klaim pemutakhiran seluruh peraturan sampai 2026. Contoh 2025 dan konteks pemeriksaan 2026 dipertahankan sesuai bahan; tarif aktual untuk transaksi lain tetap harus diperiksa.
+
 Materi kilat tambahan memakai konteks contoh 2025 dan asumsi eksplisit, bukan klaim aturan seluruh tahun atau cakupan lengkap BMP. Penjelasan PPnBM merujuk prinsip dalam naskah UU PPN setelah HPP, bukan tarif PPN lama pada artikel sejarah.
 
 - [Perpustakaan UT — EACC4206 Laboratorium Perpajakan](https://pustaka.ut.ac.id/lib/eacc4206-laboratorium-perpajakan/): Fauzan Misra, edisi 1, 2025; enam modul, dua SKS.

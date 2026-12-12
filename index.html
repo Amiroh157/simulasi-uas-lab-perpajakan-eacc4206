@@ -7,7 +7,8 @@ layout: null
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#154e43">
-  <meta name="description" content="Belajar kilat UAS Laboratorium Perpajakan EACC4206: jalur 30, 60, 120 menit, ringkasan materi, contoh, latihan pendek, dan 4 soal esai. Gratis, tanpa login.">
+  <meta name="description" content="Rangkuman interaktif EACC4206: 6 modul, materi inisiasi, kuis dengan pembahasan, kartu hafalan, latihan hitungan, dan simulasi esai. Gratis, tanpa login.">
+  <link rel="stylesheet" href="belajar.css">
   <title>Ruang Latihan — Laboratorium Perpajakan EACC4206</title>
   <style>
     :root { color-scheme: light; --ink: #183b34; --muted: #566b64; --green: #154e43; --paper: #f6f5ef; --line: #dce3da; }
@@ -134,6 +135,7 @@ layout: null
       <a class="brand" href="#beranda"><span>LP</span> Ruang Latihan</a>
       <nav aria-label="Navigasi utama">
         <a href="#belajar">Belajar kilat</a>
+        <a href="#interaktif">Interaktif</a>
         <a href="#materi">Materi</a>
         <a href="#soal">Soal</a>
         <a href="#pembahasan">Pembahasan</a>
@@ -144,10 +146,10 @@ layout: null
     <section class="hero" aria-labelledby="judul">
       <div class="eyebrow">Akuntansi · EACC4206 · Latihan mandiri</div>
       <h1 id="judul">Pahami kasusnya.<br><em>Kuasai perpajakannya.</em></h1>
-      <p class="lead">Sibuk? Mulai dari ringkasan dan contoh yang penting. Pilih jalur 30, 60, atau 120 menit, lalu uji pemahamanmu dengan latihan. Gratis, tanpa login.</p>
+      <p class="lead">Belajar dari rangkuman 6 modul, materi inisiasi, dan pola tugas. Uji pemahaman lewat kuis, kartu hafalan, dan latihan hitungan. Gratis, tanpa login.</p>
       <div class="actions">
         <a class="button" href="#belajar">Mulai belajar kilat <span aria-hidden="true">↗</span></a>
-        <a class="button secondary" href="#soal">Langsung ke soal</a>
+        <a class="button secondary" href="#interaktif">Buka belajar interaktif</a>
         <button class="button secondary" type="button" onclick="window.print()">Cetak / simpan PDF</button>
       </div>
       <div class="stats" aria-label="Ringkasan latihan">
@@ -212,6 +214,74 @@ layout: null
           <p><strong>Saat blank:</strong> tulis jenis pajak → dasar → rumus → angka → kesimpulan. Jangan mengarang nomor pasal.</p>
         </div>
       </details>
+    </section>
+    <section id="interaktif" aria-labelledby="interactive-title">
+      <div class="section-head"><h2 id="interactive-title">Baca. Ingat. Coba sendiri.</h2><span>6 modul · 24 kuis · 18 kartu · 6 latihan hitungan</span></div>
+      <p>Rangkuman mengikuti cakupan enam modul BMP EACC4206 (UT, edisi 1, 2025), dipadukan dengan inisiasi 1–8 dan pola tugas lokal. <strong>Bukan ringkasan terverifikasi seluruh isi BMP.</strong> Contoh hitungan memakai asumsi 2025; kasus pemeriksaan memakai konteks 2026.</p>
+      <div class="study-tools" hidden>
+        <div class="study-filters">
+          <label>Modul belajar
+            <select id="module-filter">
+              <option value="all">Semua modul</option>
+              <option value="1">1 · Konsep PPh & PPh 21</option>
+              <option value="2">2 · Pemotongan & pemungutan</option>
+              <option value="3">3 · PPh tahunan</option>
+              <option value="4">4 · PPN & PPnBM</option>
+              <option value="5">5 · PBB, BPHTB & meterai</option>
+              <option value="6">6 · Penegakan hukum</option>
+            </select>
+          </label>
+          <label>Cari dalam rangkuman
+            <input id="material-search" type="search" placeholder="Contoh: penyusutan, TER, SPHP" maxlength="100">
+          </label>
+        </div>
+        <p id="search-status" class="hint" role="status"></p>
+        <div class="study-progress">
+          <label for="study-progress">Progres membaca: <strong id="progress-text">0/6 modul</strong></label>
+          <progress id="study-progress" max="6" value="0">0/6</progress>
+          <p id="storage-note" class="hint">Progres dan jawaban disimpan hanya di browser ini, bukan dikirim ke server. Perangkat bersama dapat melihatnya.</p>
+          <button type="button" class="text-button" id="reset-study">Hapus progres & jawaban di perangkat ini</button>
+        </div>
+      </div>
+      <noscript><p class="notice">JavaScript tidak aktif. Rangkuman dan pembahasan tetap dapat dibaca; kuis, pencarian, dan penyimpanan progres memerlukan JavaScript.</p></noscript>
+      <div id="module-summaries">
+        {% capture modules %}{% include_relative MODUL.md %}{% endcapture %}
+        {% assign module_parts = modules | split: '## Modul ' %}
+        {% for part in module_parts offset:1 %}
+          {% assign heading = part | newline_to_br | split: '<br />' | first | strip %}
+          <details class="module-card" id="modul-{{ forloop.index }}" data-module="{{ forloop.index }}">
+            <summary>Modul {{ heading | escape }}</summary>
+            <div class="content">{{ part | remove_first: heading | markdownify }}
+              <label class="completion-control" hidden><input type="checkbox" data-complete="{{ forloop.index }}"> Saya sudah membaca dan mencoba materi modul ini</label>
+            </div>
+          </details>
+        {% endfor %}
+      </div>
+      <div class="practice-area" hidden>
+        <div class="section-head"><h3>01 / Kuis pemahaman</h3><span>Pilih jawaban, lalu baca alasannya.</span></div>
+        <p id="quiz-score" role="status"></p>
+        <button class="text-button" id="retry-quiz" type="button">Ulangi kuis pilihan modul ini</button>
+        <div class="practice-card" id="quiz-panel"></div>
+        <div class="practice-navigation">
+          <button class="button secondary" id="quiz-prev" type="button">← Soal sebelumnya</button>
+          <span id="quiz-position"></span>
+          <button class="button" id="quiz-next" type="button">Soal berikutnya →</button>
+        </div>
+        <div class="section-head"><h3>02 / Kartu hafalan</h3><span>Jawab dalam hati sebelum membuka kartu.</span></div>
+        <div class="practice-card flashcard">
+          <p id="flash-position" class="eyebrow"></p>
+          <h4 id="flash-question"></h4>
+          <button type="button" class="button secondary" id="flash-reveal" aria-expanded="false" aria-controls="flash-answer">Lihat jawaban</button>
+          <p id="flash-answer" hidden></p>
+        </div>
+        <div class="practice-navigation">
+          <button class="button secondary" id="flash-prev" type="button">← Kartu sebelumnya</button>
+          <button class="button secondary" id="flash-next" type="button">Kartu berikutnya →</button>
+        </div>
+        <div class="section-head"><h3>03 / Latihan hitungan</h3><span>Tulis rupiah penuh, tanpa desimal.</span></div>
+        <p class="hint">Boleh memakai titik pemisah ribuan (contoh: 2.000.000). Ini pemeriksa jawaban untuk kasus latihan, bukan kalkulator kewajiban pajak aktual.</p>
+        <div id="numeric-exercises"></div>
+      </div>
     </section>
     <section id="materi" aria-labelledby="material-title">
       <div class="section-head"><h2 id="material-title">Materi inti, tanpa muter-muter.</h2><span>10 topik · contoh hitungan · latihan 30 detik</span></div>
@@ -300,5 +370,7 @@ layout: null
       wrapper.appendChild(table);
     });
   </script>
+  <script src="belajar-data.js"></script>
+  <script src="belajar.js"></script>
 </body>
 </html>
